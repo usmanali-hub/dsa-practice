@@ -5,8 +5,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from graphs.clone_graph import GraphNode, clone_graph
 from graphs.course_schedule import can_finish
+from graphs.find_path_exists import valid_path
 from graphs.network_delay_time import network_delay_time
 from graphs.number_of_islands import num_islands
+from graphs.pacific_atlantic import pacific_atlantic
 
 
 def test_num_islands_counts_disjoint_groups():
@@ -140,3 +142,58 @@ def test_network_delay_time_picks_the_shorter_of_two_paths_to_the_same_node():
 
 def test_network_delay_time_single_node_with_itself_as_source():
     assert network_delay_time([], n=1, k=1) == 0
+
+
+def test_valid_path_finds_a_path_through_an_intermediate_node():
+    assert valid_path(3, [[0, 1], [1, 2]], source=0, destination=2) is True
+
+
+def test_valid_path_returns_false_when_the_destination_is_in_a_different_component():
+    assert (
+        valid_path(6, [[0, 1], [0, 2], [3, 5], [5, 4], [4, 3]], source=0, destination=5)
+        is False
+    )
+
+
+def test_valid_path_with_source_equal_to_destination_is_always_true():
+    assert valid_path(1, [], source=0, destination=0) is True
+
+
+def test_valid_path_handles_a_disconnected_isolated_node():
+    assert valid_path(4, [[0, 1], [1, 2]], source=0, destination=3) is False
+
+
+def test_pacific_atlantic_matches_the_textbook_example():
+    heights = [
+        [1, 2, 2, 3, 5],
+        [3, 2, 3, 4, 4],
+        [2, 4, 5, 3, 1],
+        [6, 7, 1, 4, 5],
+        [5, 1, 1, 2, 4],
+    ]
+    result = {tuple(cell) for cell in pacific_atlantic(heights)}
+    expected = {
+        (0, 4),
+        (1, 3),
+        (1, 4),
+        (2, 2),
+        (3, 0),
+        (3, 1),
+        (4, 0),
+    }
+    assert result == expected
+
+
+def test_pacific_atlantic_single_cell_reaches_both_oceans():
+    assert pacific_atlantic([[5]]) == [[0, 0]]
+
+
+def test_pacific_atlantic_empty_grid_returns_no_cells():
+    assert pacific_atlantic([]) == []
+    assert pacific_atlantic([[]]) == []
+
+
+def test_pacific_atlantic_a_flat_grid_reaches_both_oceans_everywhere():
+    heights = [[1, 1], [1, 1]]
+    result = {tuple(cell) for cell in pacific_atlantic(heights)}
+    assert result == {(0, 0), (0, 1), (1, 0), (1, 1)}

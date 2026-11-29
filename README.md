@@ -94,3 +94,5 @@ pytest
 | 76 | Graphs | [Course Schedule](graphs/course_schedule.py) | Kahn's algorithm: BFS topological sort by in-degree; leftover unprocessed nodes mean a cycle | O(V + E) | O(V + E) |
 | 77 | Graphs | [Clone Graph](graphs/clone_graph.py) | DFS recording each clone before recursing into its neighbors, so a cycle reuses it instead of looping | O(V + E) | O(V) |
 | 78 | Graphs | [Network Delay Time](graphs/network_delay_time.py) | Dijkstra's algorithm with a min-heap; the answer is the largest finalized distance once every reachable node is settled | O(E log V) | O(V + E) |
+| 79 | Graphs | [Find if Path Exists in Graph](graphs/find_path_exists.py) | Union-find: union every edge's endpoints, then check source and destination share a root | O((V+E) * alpha(V)) | O(V) |
+| 80 | Graphs | [Pacific Atlantic Water Flow](graphs/pacific_atlantic.py) | Flood fill backwards (uphill) from each ocean's border cells; the answer is cells reached by both | O(rows * cols) | O(rows * cols) |
