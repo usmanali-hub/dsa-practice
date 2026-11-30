@@ -9,6 +9,8 @@ from graphs.find_path_exists import valid_path
 from graphs.network_delay_time import network_delay_time
 from graphs.number_of_islands import num_islands
 from graphs.pacific_atlantic import pacific_atlantic
+from graphs.rotting_oranges import oranges_rotting
+from graphs.surrounded_regions import solve_surrounded_regions
 
 
 def test_num_islands_counts_disjoint_groups():
@@ -197,3 +199,83 @@ def test_pacific_atlantic_a_flat_grid_reaches_both_oceans_everywhere():
     heights = [[1, 1], [1, 1]]
     result = {tuple(cell) for cell in pacific_atlantic(heights)}
     assert result == {(0, 0), (0, 1), (1, 0), (1, 1)}
+
+
+def test_rotting_oranges_normal_spread():
+    grid = [
+        [2, 1, 1],
+        [1, 1, 0],
+        [0, 1, 1],
+    ]
+    assert oranges_rotting(grid) == 4
+
+
+def test_rotting_oranges_unreachable_fresh_returns_minus_one():
+    grid = [
+        [2, 1, 1],
+        [0, 1, 1],
+        [1, 0, 1],
+    ]
+    assert oranges_rotting(grid) == -1
+
+
+def test_rotting_oranges_no_fresh_initially():
+    assert oranges_rotting([[0, 2]]) == 0
+    assert oranges_rotting([[0]]) == 0
+    assert oranges_rotting([]) == 0
+
+
+def test_rotting_oranges_no_rotten_initially_returns_minus_one():
+    assert oranges_rotting([[1]]) == -1
+
+
+def test_rotting_oranges_multiple_simultaneous_sources():
+    grid = [
+        [2, 1, 0, 2],
+        [1, 1, 1, 1],
+    ]
+    assert oranges_rotting(grid) == 2
+
+
+def test_surrounded_regions_standard_case():
+    board = [
+        ["X", "X", "X", "X"],
+        ["X", "O", "O", "X"],
+        ["X", "X", "O", "X"],
+        ["X", "O", "X", "X"],
+    ]
+    solve_surrounded_regions(board)
+    expected = [
+        ["X", "X", "X", "X"],
+        ["X", "X", "X", "X"],
+        ["X", "X", "X", "X"],
+        ["X", "O", "X", "X"],
+    ]
+    assert board == expected
+
+
+def test_surrounded_regions_connected_to_border_is_preserved():
+    board = [
+        ["X", "O", "X"],
+        ["X", "O", "X"],
+        ["X", "X", "X"],
+    ]
+    solve_surrounded_regions(board)
+    assert board == [
+        ["X", "O", "X"],
+        ["X", "O", "X"],
+        ["X", "X", "X"],
+    ]
+
+
+def test_surrounded_regions_no_flips_on_all_x():
+    board = [["X", "X"], ["X", "X"]]
+    solve_surrounded_regions(board)
+    assert board == [["X", "X"], ["X", "X"]]
+
+
+def test_surrounded_regions_empty_board():
+    board: list[list[str]] = []
+    solve_surrounded_regions(board)
+    assert board == []
+

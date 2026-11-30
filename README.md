@@ -96,7 +96,9 @@ pytest
 | 78 | Graphs | [Network Delay Time](graphs/network_delay_time.py) | Dijkstra's algorithm with a min-heap; the answer is the largest finalized distance once every reachable node is settled | O(E log V) | O(V + E) |
 | 79 | Graphs | [Find if Path Exists in Graph](graphs/find_path_exists.py) | Union-find: union every edge's endpoints, then check source and destination share a root | O((V+E) * alpha(V)) | O(V) |
 | 80 | Graphs | [Pacific Atlantic Water Flow](graphs/pacific_atlantic.py) | Flood fill backwards (uphill) from each ocean's border cells; the answer is cells reached by both | O(rows * cols) | O(rows * cols) |
-| 81 | Heaps | [Last Stone Weight](heaps/last_stone_weight.py) | Max-heap (negated min-heap) of stone weights; repeatedly smash the two heaviest together | O(n log n) | O(n) |
-| 82 | Heaps | [Kth Largest Element in an Array](heaps/kth_largest_element.py) | Bounded min-heap of size k; the root after scanning everything is the kth largest | O(n log k) | O(k) |
-| 83 | Heaps | [Top K Frequent Elements](heaps/top_k_frequent.py) | Count frequencies, then a bounded min-heap of size k keyed by (frequency, value) | O(n log k) | O(n) |
-| 84 | Heaps | [Merge K Sorted Lists](heaps/merge_k_sorted_lists.py) | Min-heap of one head node per list, keyed by (value, list index) to avoid comparing nodes directly | O(n log k) | O(k) |
+| 81 | Graphs | [Rotting Oranges](graphs/rotting_oranges.py) | Multi-source BFS layer-by-layer; track remaining fresh oranges and elapsed minutes | O(rows * cols) | O(rows * cols) |
+| 82 | Graphs | [Surrounded Regions](graphs/surrounded_regions.py) | Boundary-connected flood fill: protect border-connected 'O's, flip surrounded regions to 'X' | O(rows * cols) | O(rows * cols) |
+| 83 | Heaps | [Last Stone Weight](heaps/last_stone_weight.py) | Max-heap (negated min-heap) of stone weights; repeatedly smash the two heaviest together | O(n log n) | O(n) |
+| 84 | Heaps | [Kth Largest Element in an Array](heaps/kth_largest_element.py) | Bounded min-heap of size k; the root after scanning everything is the kth largest | O(n log k) | O(k) |
+| 85 | Heaps | [Top K Frequent Elements](heaps/top_k_frequent.py) | Count frequencies, then a bounded min-heap of size k keyed by (frequency, value) | O(n log k) | O(n) |
+| 86 | Heaps | [Merge K Sorted Lists](heaps/merge_k_sorted_lists.py) | Min-heap of one head node per list, keyed by (value, list index) to avoid comparing nodes directly | O(n log k) | O(k) |
