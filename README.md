@@ -102,3 +102,5 @@ pytest
 | 84 | Heaps | [Kth Largest Element in an Array](heaps/kth_largest_element.py) | Bounded min-heap of size k; the root after scanning everything is the kth largest | O(n log k) | O(k) |
 | 85 | Heaps | [Top K Frequent Elements](heaps/top_k_frequent.py) | Count frequencies, then a bounded min-heap of size k keyed by (frequency, value) | O(n log k) | O(n) |
 | 86 | Heaps | [Merge K Sorted Lists](heaps/merge_k_sorted_lists.py) | Min-heap of one head node per list, keyed by (value, list index) to avoid comparing nodes directly | O(n log k) | O(k) |
+| 87 | Heaps | [K Closest Points to Origin](heaps/k_closest_points.py) | Bounded max-heap of size k on negated squared distance; skips the sqrt entirely | O(n log k) | O(k) |
+| 88 | Heaps | [Task Scheduler](heaps/task_scheduler.py) | Max-heap of remaining counts, scheduled in rounds of size n+1 so the most frequent task always runs first | O(total log 26) | O(26) |
