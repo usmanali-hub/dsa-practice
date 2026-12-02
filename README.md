@@ -108,3 +108,5 @@ pytest
 | 90 | Heaps | [Reorganize String](heaps/reorganize_string.py) | Max-heap on character counts; pop the two most frequent each round so no two adjacent characters match | O(n log k) | O(k) |
 | 91 | Recursion/Backtracking | [Subsets](recursion_backtracking/subsets.py) | Branch include/exclude at each index, recording every prefix as a valid subset along the way | O(n * 2^n) | O(n) |
 | 92 | Recursion/Backtracking | [Word Search](recursion_backtracking/word_search.py) | DFS from every matching start cell; mark/restore each cell around the recursive call so a path never reuses a cell | O(rows * cols * 4^len) | O(len) |
+| 93 | Recursion/Backtracking | [Permutations](recursion_backtracking/permutations.py) | Backtracking with a "used" set; record the full ordering once it reaches target length | O(n * n!) | O(n) |
+| 94 | Recursion/Backtracking | [Combination Sum](recursion_backtracking/combination_sum.py) | Backtracking over sorted candidates with a non-decreasing start index, allowing reuse; breaks early once a candidate exceeds the remaining target | O(n^(target/min)) | O(target/min) |
