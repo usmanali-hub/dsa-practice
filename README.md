@@ -104,3 +104,5 @@ pytest
 | 86 | Heaps | [Merge K Sorted Lists](heaps/merge_k_sorted_lists.py) | Min-heap of one head node per list, keyed by (value, list index) to avoid comparing nodes directly | O(n log k) | O(k) |
 | 87 | Heaps | [K Closest Points to Origin](heaps/k_closest_points.py) | Bounded max-heap of size k on negated squared distance; skips the sqrt entirely | O(n log k) | O(k) |
 | 88 | Heaps | [Task Scheduler](heaps/task_scheduler.py) | Max-heap of remaining counts, scheduled in rounds of size n+1 so the most frequent task always runs first | O(total log 26) | O(26) |
+| 89 | Heaps | [Find Median from Data Stream](heaps/find_median_from_stream.py) | Two balanced heaps - a max-heap of the smaller half, a min-heap of the larger half - keep the median at the top | O(log n) add, O(1) median | O(n) |
+| 90 | Heaps | [Reorganize String](heaps/reorganize_string.py) | Max-heap on character counts; pop the two most frequent each round so no two adjacent characters match | O(n log k) | O(k) |
