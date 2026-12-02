@@ -106,3 +106,5 @@ pytest
 | 88 | Heaps | [Task Scheduler](heaps/task_scheduler.py) | Max-heap of remaining counts, scheduled in rounds of size n+1 so the most frequent task always runs first | O(total log 26) | O(26) |
 | 89 | Heaps | [Find Median from Data Stream](heaps/find_median_from_stream.py) | Two balanced heaps - a max-heap of the smaller half, a min-heap of the larger half - keep the median at the top | O(log n) add, O(1) median | O(n) |
 | 90 | Heaps | [Reorganize String](heaps/reorganize_string.py) | Max-heap on character counts; pop the two most frequent each round so no two adjacent characters match | O(n log k) | O(k) |
+| 91 | Recursion/Backtracking | [Subsets](recursion_backtracking/subsets.py) | Branch include/exclude at each index, recording every prefix as a valid subset along the way | O(n * 2^n) | O(n) |
+| 92 | Recursion/Backtracking | [Word Search](recursion_backtracking/word_search.py) | DFS from every matching start cell; mark/restore each cell around the recursive call so a path never reuses a cell | O(rows * cols * 4^len) | O(len) |
