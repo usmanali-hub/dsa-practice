@@ -112,3 +112,5 @@ pytest
 | 94 | Recursion/Backtracking | [Combination Sum](recursion_backtracking/combination_sum.py) | Backtracking over sorted candidates with a non-decreasing start index, allowing reuse; breaks early once a candidate exceeds the remaining target | O(n^(target/min)) | O(target/min) |
 | 95 | Recursion/Backtracking | [Palindrome Partitioning](recursion_backtracking/palindrome_partitioning.py) | Backtrack over cut points, only recursing into prefixes that are themselves palindromes | O(n * 2^n) | O(n) |
 | 96 | Recursion/Backtracking | [N-Queens](recursion_backtracking/n_queens.py) | One queen per row; O(1) column/diagonal conflict checks via three tracking sets | O(n!) | O(n) |
+| 97 | Recursion/Backtracking | [Letter Combinations of a Phone Number](recursion_backtracking/letter_combinations.py) | Backtrack one digit at a time over each digit's keypad letters | O(4^n) | O(n) |
+| 98 | Recursion/Backtracking | [Generate Parentheses](recursion_backtracking/generate_parentheses.py) | Backtrack tracking open/close counts; only close when it wouldn't exceed opens so far | O(Catalan(n)) | O(n) |
