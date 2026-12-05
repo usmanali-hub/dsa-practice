@@ -116,3 +116,5 @@ pytest
 | 98 | Recursion/Backtracking | [Generate Parentheses](recursion_backtracking/generate_parentheses.py) | Backtrack tracking open/close counts; only close when it wouldn't exceed opens so far | O(Catalan(n)) | O(n) |
 | 99 | Dynamic Programming | [Climbing Stairs](dynamic_programming/climbing_stairs.py) | Bottom-up DP: ways to reach step i is ways to reach i-1 plus ways to reach i-2 (Fibonacci recurrence), kept as two rolling variables | O(n) | O(1) |
 | 100 | Dynamic Programming | [Coin Change](dynamic_programming/coin_change.py) | Bottom-up DP over every amount 0..target; each amount's answer reuses the already-solved answer for amount minus each coin | O(amount * coins) | O(amount) |
+| 101 | Dynamic Programming | [House Robber](dynamic_programming/house_robber.py) | Bottom-up DP: best total at house i is max(skip it, rob it + best total two houses back) | O(n) | O(1) |
+| 102 | Dynamic Programming | [Longest Increasing Subsequence](dynamic_programming/longest_increasing_subsequence.py) | Bottom-up DP: dp[i] is the longest increasing subsequence ending at i, built from every earlier smaller element's dp value | O(n^2) | O(n) |
