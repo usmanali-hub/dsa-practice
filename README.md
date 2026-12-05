@@ -114,3 +114,5 @@ pytest
 | 96 | Recursion/Backtracking | [N-Queens](recursion_backtracking/n_queens.py) | One queen per row; O(1) column/diagonal conflict checks via three tracking sets | O(n!) | O(n) |
 | 97 | Recursion/Backtracking | [Letter Combinations of a Phone Number](recursion_backtracking/letter_combinations.py) | Backtrack one digit at a time over each digit's keypad letters | O(4^n) | O(n) |
 | 98 | Recursion/Backtracking | [Generate Parentheses](recursion_backtracking/generate_parentheses.py) | Backtrack tracking open/close counts; only close when it wouldn't exceed opens so far | O(Catalan(n)) | O(n) |
+| 99 | Dynamic Programming | [Climbing Stairs](dynamic_programming/climbing_stairs.py) | Bottom-up DP: ways to reach step i is ways to reach i-1 plus ways to reach i-2 (Fibonacci recurrence), kept as two rolling variables | O(n) | O(1) |
+| 100 | Dynamic Programming | [Coin Change](dynamic_programming/coin_change.py) | Bottom-up DP over every amount 0..target; each amount's answer reuses the already-solved answer for amount minus each coin | O(amount * coins) | O(amount) |
