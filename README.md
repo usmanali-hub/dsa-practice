@@ -118,3 +118,5 @@ pytest
 | 100 | Dynamic Programming | [Coin Change](dynamic_programming/coin_change.py) | Bottom-up DP over every amount 0..target; each amount's answer reuses the already-solved answer for amount minus each coin | O(amount * coins) | O(amount) |
 | 101 | Dynamic Programming | [House Robber](dynamic_programming/house_robber.py) | Bottom-up DP: best total at house i is max(skip it, rob it + best total two houses back) | O(n) | O(1) |
 | 102 | Dynamic Programming | [Longest Increasing Subsequence](dynamic_programming/longest_increasing_subsequence.py) | Bottom-up DP: dp[i] is the longest increasing subsequence ending at i, built from every earlier smaller element's dp value | O(n^2) | O(n) |
+| 103 | Dynamic Programming | [Maximum Subarray](dynamic_programming/maximum_subarray.py) | Kadane's algorithm: best sum ending here is max(start fresh, extend the previous best) | O(n) | O(1) |
+| 104 | Dynamic Programming | [Unique Paths](dynamic_programming/unique_paths.py) | 2D grid DP collapsed to one rolling row: ways to reach a cell is ways from above plus ways from the left | O(m*n) | O(n) |
