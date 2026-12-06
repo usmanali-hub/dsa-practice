@@ -120,3 +120,5 @@ pytest
 | 102 | Dynamic Programming | [Longest Increasing Subsequence](dynamic_programming/longest_increasing_subsequence.py) | Bottom-up DP: dp[i] is the longest increasing subsequence ending at i, built from every earlier smaller element's dp value | O(n^2) | O(n) |
 | 103 | Dynamic Programming | [Maximum Subarray](dynamic_programming/maximum_subarray.py) | Kadane's algorithm: best sum ending here is max(start fresh, extend the previous best) | O(n) | O(1) |
 | 104 | Dynamic Programming | [Unique Paths](dynamic_programming/unique_paths.py) | 2D grid DP collapsed to one rolling row: ways to reach a cell is ways from above plus ways from the left | O(m*n) | O(n) |
+| 105 | Dynamic Programming | [Word Break](dynamic_programming/word_break.py) | Bottom-up DP: dp[i] is true if the prefix of length i can be fully segmented into dictionary words | O(n^2) | O(n) |
+| 106 | Dynamic Programming | [0/1 Knapsack](dynamic_programming/knapsack.py) | Bottom-up DP over capacity, rolling array updated backwards per item so each item is used at most once | O(items*capacity) | O(capacity) |
