@@ -122,3 +122,5 @@ pytest
 | 104 | Dynamic Programming | [Unique Paths](dynamic_programming/unique_paths.py) | 2D grid DP collapsed to one rolling row: ways to reach a cell is ways from above plus ways from the left | O(m*n) | O(n) |
 | 105 | Dynamic Programming | [Word Break](dynamic_programming/word_break.py) | Bottom-up DP: dp[i] is true if the prefix of length i can be fully segmented into dictionary words | O(n^2) | O(n) |
 | 106 | Dynamic Programming | [0/1 Knapsack](dynamic_programming/knapsack.py) | Bottom-up DP over capacity, rolling array updated backwards per item so each item is used at most once | O(items*capacity) | O(capacity) |
+| 107 | Greedy | [Assign Cookies](greedy/assign_cookies.py) | Sort both lists; give the smallest sufficient cookie to the least-greedy unsatisfied child | O(n log n + m log m) | O(1) |
+| 108 | Greedy | [Jump Game](greedy/jump_game.py) | Track the furthest reachable index while scanning left to right; fail only if the current index outruns it | O(n) | O(1) |
