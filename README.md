@@ -124,3 +124,5 @@ pytest
 | 106 | Dynamic Programming | [0/1 Knapsack](dynamic_programming/knapsack.py) | Bottom-up DP over capacity, rolling array updated backwards per item so each item is used at most once | O(items*capacity) | O(capacity) |
 | 107 | Greedy | [Assign Cookies](greedy/assign_cookies.py) | Sort both lists; give the smallest sufficient cookie to the least-greedy unsatisfied child | O(n log n + m log m) | O(1) |
 | 108 | Greedy | [Jump Game](greedy/jump_game.py) | Track the furthest reachable index while scanning left to right; fail only if the current index outruns it | O(n) | O(1) |
+| 109 | Greedy | [Lemonade Change](greedy/lemonade_change.py) | Track only $5/$10 counts on hand; for $15 change, break a $10+$5 before three $5s to stay maximally flexible | O(n) | O(1) |
+| 110 | Greedy | [Gas Station](greedy/gas_station.py) | One pass tracking running surplus; any station where it goes negative rules out every start up to and including it | O(n) | O(1) |
