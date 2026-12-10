@@ -126,3 +126,5 @@ pytest
 | 108 | Greedy | [Jump Game](greedy/jump_game.py) | Track the furthest reachable index while scanning left to right; fail only if the current index outruns it | O(n) | O(1) |
 | 109 | Greedy | [Lemonade Change](greedy/lemonade_change.py) | Track only $5/$10 counts on hand; for $15 change, break a $10+$5 before three $5s to stay maximally flexible | O(n) | O(1) |
 | 110 | Greedy | [Gas Station](greedy/gas_station.py) | One pass tracking running surplus; any station where it goes negative rules out every start up to and including it | O(n) | O(1) |
+| 111 | Greedy | [Maximum Units on a Truck](greedy/maximum_units_on_truck.py) | Sort box types by units-per-box descending, fill truck capacity from the richest type down | O(n log n) | O(1) |
+| 112 | Greedy | [Partition Labels](greedy/partition_labels.py) | Track each letter's last occurrence; close a partition the moment the scan reaches the furthest last-occurrence seen so far | O(n) | O(1) |
