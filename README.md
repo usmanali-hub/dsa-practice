@@ -128,3 +128,5 @@ pytest
 | 110 | Greedy | [Gas Station](greedy/gas_station.py) | One pass tracking running surplus; any station where it goes negative rules out every start up to and including it | O(n) | O(1) |
 | 111 | Greedy | [Maximum Units on a Truck](greedy/maximum_units_on_truck.py) | Sort box types by units-per-box descending, fill truck capacity from the richest type down | O(n log n) | O(1) |
 | 112 | Greedy | [Partition Labels](greedy/partition_labels.py) | Track each letter's last occurrence; close a partition the moment the scan reaches the furthest last-occurrence seen so far | O(n) | O(1) |
+| 113 | Greedy | [Best Time to Buy and Sell Stock II](greedy/best_time_to_buy_and_sell_stock_ii.py) | Sum every positive day-to-day price increase | O(n) | O(1) |
+| 114 | Greedy | [Task Scheduler](greedy/task_scheduler.py) | Frame the schedule around the most frequent task's cooldown windows, falling back to total task count when enough distinct tasks fill every slot | O(t) | O(1) |
