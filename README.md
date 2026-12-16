@@ -130,3 +130,5 @@ pytest
 | 112 | Greedy | [Partition Labels](greedy/partition_labels.py) | Track each letter's last occurrence; close a partition the moment the scan reaches the furthest last-occurrence seen so far | O(n) | O(1) |
 | 113 | Greedy | [Best Time to Buy and Sell Stock II](greedy/best_time_to_buy_and_sell_stock_ii.py) | Sum every positive day-to-day price increase | O(n) | O(1) |
 | 114 | Greedy | [Task Scheduler](greedy/task_scheduler.py) | Frame the schedule around the most frequent task's cooldown windows, falling back to total task count when enough distinct tasks fill every slot | O(t) | O(1) |
+| 115 | Arrays | [Majority Element](arrays/majority_element.py) | Boyer-Moore voting: track one candidate and a count, swap candidates when the count hits zero | O(n) | O(1) |
+| 116 | Arrays | [3Sum](arrays/three_sum.py) | Sort, fix each element as the smallest of a triplet, two-pointer sweep over the rest with duplicate-skipping | O(n^2) | O(1) |
