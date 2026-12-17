@@ -132,3 +132,5 @@ pytest
 | 114 | Greedy | [Task Scheduler](greedy/task_scheduler.py) | Frame the schedule around the most frequent task's cooldown windows, falling back to total task count when enough distinct tasks fill every slot | O(t) | O(1) |
 | 115 | Arrays | [Majority Element](arrays/majority_element.py) | Boyer-Moore voting: track one candidate and a count, swap candidates when the count hits zero | O(n) | O(1) |
 | 116 | Arrays | [3Sum](arrays/three_sum.py) | Sort, fix each element as the smallest of a triplet, two-pointer sweep over the rest with duplicate-skipping | O(n^2) | O(1) |
+| 117 | Arrays | [Missing Number](arrays/missing_number.py) | Gauss sum formula minus the actual array sum | O(n) | O(1) |
+| 118 | Arrays | [Subarray Sum Equals K](arrays/subarray_sum_equals_k.py) | Running prefix sum with a hash map of prefix-sum counts | O(n) | O(n) |
