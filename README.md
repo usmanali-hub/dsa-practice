@@ -134,3 +134,5 @@ pytest
 | 116 | Arrays | [3Sum](arrays/three_sum.py) | Sort, fix each element as the smallest of a triplet, two-pointer sweep over the rest with duplicate-skipping | O(n^2) | O(1) |
 | 117 | Arrays | [Missing Number](arrays/missing_number.py) | Gauss sum formula minus the actual array sum | O(n) | O(1) |
 | 118 | Arrays | [Subarray Sum Equals K](arrays/subarray_sum_equals_k.py) | Running prefix sum with a hash map of prefix-sum counts | O(n) | O(n) |
+| 119 | Arrays | [Plus One](arrays/plus_one.py) | Walk digits from the end, carrying until a digit is less than 9 | O(n) | O(1) |
+| 120 | Arrays | [Rotate Array](arrays/rotate_array.py) | Triple reversal: reverse all, reverse first k, reverse the rest | O(n) | O(1) |
